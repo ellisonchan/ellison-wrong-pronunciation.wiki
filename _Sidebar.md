@@ -1,3 +1,5 @@
-1. Home
-2. Words Commonly Mispronounced, 易错发音单词
-3. Frequently Used Abbreviations，常用缩写
+1. [Home](https://github.com/ellisonchan/ellison-wrong-pronunciation/wiki)
+2. [Words Commonly Mispronounced, 易错发音单词](https://github.com/ellisonchan/ellison-wrong-pronunciation/wiki/Words-Commonly-Mispronounced,-%E6%98%93%E9%94%99%E5%8F%91%E9%9F%B3%E5%8D%95%E8%AF%8D)
+3. [Frequently Used Abbreviations，常用缩写](https://github.com/ellisonchan/ellison-wrong-pronunciation/wiki/Frequently-Used-Abbreviations%EF%BC%8C%E5%B8%B8%E7%94%A8%E7%BC%A9%E5%86%99)
+    1. [Office / process related](https://github.com/ellisonchan/ellison-wrong-pronunciation/wiki/Frequently-Used-Abbreviations，常用缩写#office--process-related)
+    2. [IT related](https://github.com/ellisonchan/ellison-wrong-pronunciation/wiki/Frequently-Used-Abbreviations，常用缩写#it-related)
