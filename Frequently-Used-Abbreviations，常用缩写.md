@@ -1,6 +1,5 @@
-## Frequently Used Abbreviations，常用缩写
 
-### Office / process related
+## Office / process related
 
 | Name           | Full Name，全称                            | Chinese Interpretation, 中文释义                             |
 | -------------- | ------------------------------------------ | ------------------------------------------------------------ |
@@ -68,7 +67,7 @@
 | WFH            | Work From Home                             | 在家办公                                                     |
 | WIP            | Work in Progress                           | 在制品，正在进行的工作                                       |
 
-### IT related
+## IT related
 
 | Name | Full Name，全称                       | Chinese Interpretation, 中文释义                |
 | ---- | ------------------------------------- | ----------------------------------------------- |
